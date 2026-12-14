@@ -6,6 +6,7 @@
 <title>Workforce Studio</title>
 <meta name="description" content="Workforce Studio: the console for your Digits.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="dew-setup.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,18 +23,22 @@
         <div class="results" id="results" hidden></div>
       </div>
       <div class="top-actions">
+        <div class="seg" id="homeSeg" role="group" aria-label="Prototype: Home state" hidden></div>
         <div class="menu-wrap">
           <button class="btn primary" id="createBtn"><span id="plusIc"></span>Create</button>
           <div class="menu" id="createMenu" hidden></div>
         </div>
+        <button class="icon-btn" id="askBtn" aria-label="Ask AI" aria-pressed="false"></button>
         <a class="icon-btn" href="#/inbox" id="bell" aria-label="Inbox"></a>
         <span class="proto">Prototype</span>
       </div>
     </header>
     <main class="page" id="page" tabindex="-1"></main>
   </div>
+  <div class="dsc"><div class="dsc-dock" id="dock"></div></div>
 </div>
 <div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="setup-tpl.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
