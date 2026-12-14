@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workforce Studio</title>
+<meta name="description" content="Workforce Studio: the console for your Digits.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="nav" id="nav" aria-label="Workforce Studio"></aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="collapse" aria-label="Toggle navigation"></button>
+      <div class="crumb" id="crumb"></div>
+      <div class="search" id="search">
+        <span class="search-ic" id="searchIc"></span>
+        <input id="q" type="text" placeholder="Search Digits, automations, skills" autocomplete="off" aria-label="Search">
+        <kbd>/</kbd>
+        <div class="results" id="results" hidden></div>
+      </div>
+      <div class="top-actions">
+        <div class="menu-wrap">
+          <button class="btn primary" id="createBtn"><span id="plusIc"></span>Create</button>
+          <div class="menu" id="createMenu" hidden></div>
+        </div>
+        <a class="icon-btn" href="#/inbox" id="bell" aria-label="Inbox"></a>
+        <span class="proto">Prototype</span>
+      </div>
+    </header>
+    <main class="page" id="page" tabindex="-1"></main>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
